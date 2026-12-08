@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  =====================================================================
+  CONFIG: links for the buttons below. Fill these in with one edit.
+  - instagram / x: just the handle, no "@" and no URL (e.g. "somehandle")
+  - email: the full address (e.g. "hello@example.com")
+  Leave a value as "" to keep that button showing "Coming soon".
+  =====================================================================
+  TODO: Instagram handle
+  TODO: X handle
+  TODO: contact email
+  =====================================================================
+-->
+<script>
+  window.IM_LINKS = {
+    instagram: "",
+    x: "",
+    email: ""
+  };
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intrusively Maternal</title>
+<meta name="description" content="SAHM of 2 under 2. Domestic chaos &amp; questionable amounts of DIY. Documenting my journey through motherhood without losing myself.">
+<meta name="theme-color" content="#fbf3ea">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Intrusively Maternal">
+<meta property="og:title" content="Intrusively Maternal">
+<meta property="og:description" content="SAHM of 2 under 2. Domestic chaos &amp; questionable amounts of DIY. Documenting my journey through motherhood without losing myself.">
+<meta property="og:url" content="https://dylanpolk-ai.github.io/intrusively-maternal/">
+<meta property="og:image" content="https://dylanpolk-ai.github.io/intrusively-maternal/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Intrusively Maternal">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Intrusively Maternal">
+<meta name="twitter:image" content="https://dylanpolk-ai.github.io/intrusively-maternal/assets/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/jazzmin-square.webp" type="image/webp" media="(max-width: 819px)">
+<link rel="preload" as="image" href="assets/jazzmin-portrait.webp" type="image/webp" media="(min-width: 820px)">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..600,50;1,9..144,500,50&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cream: #fbf3ea;
+    --cream-deep: #f4e7d8;
+    --blush: #f1d3cc;
+    --blush-deep: #e4b3aa;
+    --sage: #b9c4ad;
+    --sage-deep: #8a9a7e;
+    --ink: #5a433b;
+    --ink-soft: #7d665c;
+    --card: #fffaf5;
+    --serif: "Fraunces", "Georgia", serif;
+    --sans: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--sans);
+    color: var(--ink);
+    background:
+      radial-gradient(60vmax 60vmax at 10% -10%, #f8e3da 0%, transparent 60%),
+      radial-gradient(50vmax 50vmax at 110% 110%, #e3e9da 0%, transparent 60%),
+      var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 18px;
+  }
+  .page {
+    width: 100%;
+    max-width: 980px;
+    background: var(--card);
+    border-radius: 36px;
+    box-shadow: 0 24px 60px -30px rgba(110, 80, 66, .35), 0 2px 0 rgba(255,255,255,.8) inset;
+    padding: 40px 24px 36px;
+    display: grid;
+    gap: 28px;
+    justify-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .page::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 2px dashed rgba(228, 179, 170, .55);
+    border-radius: 28px;
+    pointer-events: none;
+  }
+  .photo { position: relative; z-index: 1; }
+  .photo-circle {
+    display: block;
+    width: min(68vw, 260px);
+    aspect-ratio: 1;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #fff;
+    box-shadow: 0 0 0 6px var(--blush), 0 18px 36px -18px rgba(110, 80, 66, .45);
+  }
+  .photo-portrait { display: none; }
+  .content { position: relative; z-index: 1; max-width: 460px; }
+  .sprig {
+    display: block;
+    margin: 0 auto 10px;
+    width: 64px;
+    height: 22px;
+    color: var(--sage-deep);
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-variation-settings: "SOFT" 60;
+    font-size: clamp(2.4rem, 10vw, 3.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin: 0 0 22px;
+    color: var(--ink);
+  }
+  h1 span { display: block; }
+  h1 .second { font-style: italic; color: #a8655b; }
+  .bio {
+    font-size: 1.12rem;
+    line-height: 1.75;
+    color: var(--ink-soft);
+    margin: 0 0 30px;
+  }
+  .links {
+    display: grid;
+    gap: 12px;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 1.02rem;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--blush);
+    border: 2px solid transparent;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn.x     { background: var(--cream-deep); }
+  .btn.email { background: #dfe6d6; }
+  a.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px -12px rgba(110, 80, 66, .5); }
+  a.btn:focus-visible { outline: 3px solid var(--sage-deep); outline-offset: 3px; }
+  .btn.soon {
+    cursor: default;
+    background: transparent;
+    border: 2px dashed rgba(125, 102, 92, .35);
+    color: var(--ink-soft);
+  }
+  .btn .tag {
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(185, 196, 173, .45);
+    color: var(--ink-soft);
+  }
+  @media (min-width: 820px) {
+    .page {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+      gap: 48px;
+      padding: 48px;
+      text-align: left;
+      align-items: center;
+    }
+    .photo-circle { display: none; }
+    .photo-portrait {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 220px 220px 28px 28px;
+      border: 8px solid #fff;
+      box-shadow: 0 0 0 6px var(--blush), 0 24px 44px -22px rgba(110, 80, 66, .45);
+    }
+    .sprig { margin-left: 0; }
+    .links { margin: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <div class="photo">
+      <img class="photo-circle" src="assets/jazzmin-square.webp" width="800" height="800" alt="Jazzmin, Intrusively Maternal">
+      <img class="photo-portrait" src="assets/jazzmin-portrait.webp" width="1009" height="1200" alt="Jazzmin, Intrusively Maternal">
+    </div>
+
+    <div class="content">
+      <svg class="sprig" viewBox="0 0 64 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+        <path d="M2 12c14-2 30-2 60 0"/>
+        <path d="M14 11c-2-5 1-8 5-8-1 4-2 6-5 8zM26 10c-1-5 2-8 6-8-1 4-3 6-6 8zM38 10c0-5 3-8 7-8-1 4-3 6-7 8zM50 11c0-5 3-8 7-8-1 4-3 6-7 8z"/>
+        <path d="M20 13c2 4-1 7-5 7 1-4 2-6 5-7zM32 13c2 4-1 7-5 7 1-4 2-6 5-7zM44 13c2 4-1 7-5 7 1-4 2-6 5-7z"/>
+      </svg>
+      <h1><span>Intrusively</span><span class="second">Maternal</span></h1>
+
+      <p class="bio">SAHM of 2 under 2 👧🏼👦🏻<br>
+Domestic chaos &amp; questionable amounts of DIY.<br>
+Documenting my journey through motherhood without losing myself.<br>
+🎙️Tred Talk</p>
+
+      <nav class="links" aria-label="Social links and contact">
+        <span class="btn instagram soon" data-link="instagram" role="link" aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Instagram <span class="tag">Coming soon</span>
+        </span>
+        <span class="btn x soon" data-link="x" role="link" aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3z"/></svg>
+          X <span class="tag">Coming soon</span>
+        </span>
+        <span class="btn email soon" data-link="email" role="link" aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+          Email <span class="tag">Coming soon</span>
+        </span>
+      </nav>
+    </div>
+  </main>
+
+<script>
+  (function () {
+    var cfg = window.IM_LINKS || {};
+    var build = {
+      instagram: function (v) { return "https://www.instagram.com/" + v.replace(/^@/, "") + "/"; },
+      x:         function (v) { return "https://x.com/" + v.replace(/^@/, ""); },
+      email:     function (v) { return "mailto:" + v; }
+    };
+    Object.keys(build).forEach(function (key) {
+      var value = (cfg[key] || "").trim();
+      var el = document.querySelector('[data-link="' + key + '"]');
+      if (!value || !el) return;
+      var a = document.createElement("a");
+      a.className = el.className.replace(/\s*\bsoon\b/, "");
+      a.href = build[key](value);
+      if (key !== "email") { a.target = "_blank"; a.rel = "noopener"; }
+      var tag = el.querySelector(".tag");
+      if (tag) tag.remove();
+      a.innerHTML = el.innerHTML;
+      el.replaceWith(a);
+    });
+  })();
+</script>
+</body>
+</html>
